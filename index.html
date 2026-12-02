@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#091827">
+    <title>31 días para alguien especial</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="snow-layer" aria-hidden="true"></div>
+
+    <main class="page">
+        <header class="hero">
+            <div class="moon"></div>
+            <div class="mountain mountain-back"></div>
+            <div class="mountain mountain-front"></div>
+
+            <div class="village" aria-hidden="true">
+                <span class="house house-one">⌂</span>
+                <span class="house house-two">⌂</span>
+                <span class="house house-three">⌂</span>
+            </div>
+
+            <div class="hero-content">
+                <p class="eyebrow">UNA SORPRESA PARA ALGUIEN ESPECIAL</p>
+                <h1>31 días <span>para ti</span></h1>
+                <p class="hero-name">Heidy Cuesta</p>
+                <div class="ornament"><span>✧</span> ❄ <span>✧</span></div>
+                <p class="hero-description">
+                    Treinta y un pequeños detalles inspirados en las cosas que te hacen feliz.
+                </p>
+                <p class="hero-date">DEL 1 AL 31 DE DICIEMBRE · 2026</p>
+            </div>
+        </header>
+
+        <section class="intro">
+            <p class="intro-script">Un detalle cada día...</p>
+            <h2>Tu calendario de sorpresas</h2>
+            <p>
+                Cada puerta guarda una carta y una pequeña sorpresa.
+                Ábrelas a medida que pasen los días.
+            </p>
+
+            <div class="progress-area">
+                <div class="progress-label">
+                    <span>Tu recorrido de sorpresas</span>
+                    <span id="progressText">0 de 31 días</span>
+                </div>
+                <div class="progress-track">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p id="availabilityMessage" class="availability-message"></p>
+            </div>
+        </section>
+
+        <section class="calendar-section">
+            <div class="section-heading">
+                <span>✧</span>
+                <h2>Elige tu día</h2>
+                <span>✧</span>
+            </div>
+            <div class="calendar-grid" id="calendarGrid"></div>
+            <p class="calendar-note">
+                ❄ Las puertas se desbloquean con el paso de los días.
+            </p>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-star">✧</div>
+            <p>Que nunca te falten motivos para sonreír.</p>
+            <span>Con cariño, alguien que preparó algo especial para ti.</span>
+        </footer>
+    </main>
+
+    <div class="modal" id="surpriseModal" aria-hidden="true">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+
+        <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+            <button class="close-modal" id="closeModal" aria-label="Cerrar">×</button>
+
+            <div class="modal-top-decoration">✧ ❄ ✧</div>
+            <p class="modal-day" id="modalDay">DÍA 1</p>
+            <div class="modal-icon" id="modalIcon">🌹</div>
+            <h2 id="modalTitle">Una sorpresa para ti</h2>
+
+            <div class="letter">
+                <div class="letter-line"></div>
+                <p id="modalMessage"></p>
+                <p class="letter-signature" id="modalSignature">Con cariño...</p>
+                <div class="letter-line"></div>
+            </div>
+
+            <div class="gift-section">
+                <p class="gift-caption">Y ahora... hay algo más para ti</p>
+                <div class="gift-box-icon">🎁</div>
+                <h3 id="giftTitle">Tu segunda sorpresa</h3>
+                <p id="giftDescription"></p>
+
+                <button class="gift-button" id="memoryButton">
+                    DESCUBRIR MI SORPRESA <span>✧</span>
+                </button>
+
+                <div class="memory-reveal" id="memoryReveal" hidden>
+                    <div class="reveal-sparkles">✧ ✦ ❄ ✦ ✧</div>
+                    <div class="reveal-icon" id="revealIcon">💙</div>
+                    <h3 id="revealTitle">Un detalle para ti</h3>
+                    <p id="revealMessage"></p>
+                    <div class="photo-placeholder" id="photoPlaceholder" hidden>
+                        <span>📷</span>
+                        <p>Aquí habrá un espacio para nuestra fotografía.</p>
+                        <div class="photo-gallery">
+                            <img src="fotos/recuerdo-1.jpeg" alt="Recuerdo juntas 1">
+                            <img src="fotos/recuerdo-2.jpeg" alt="Recuerdo juntas 2">
+                            <img src="fotos/recuerdo-3.jpeg" alt="Recuerdo juntas 3">
+                            <img src="fotos/recuerdo-4.jpeg" alt="Recuerdo juntas 4">
+                        </div>
+                    </div>
+                    <div class="reveal-sparkles">✧ ✦ ❄ ✦ ✧</div>
+                </div>
+            </div>
+
+            <p class="modal-footer">Un día a la vez. Una sorpresa a la vez. ❄</p>
+        </section>
+    </div>
+
+    <script src="sorpresas.js"></script>
+</body>
+</html>
