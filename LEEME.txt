@@ -1,0 +1,32 @@
+EL JARDÍN MÁGICO DE LA MEJOR HERMANA
+========================
+
+ARCHIVOS
+- index.html: estructura de la página.
+- estilos.css: diseño, flores, mariposas y animaciones.
+- sorpresas.js: las 31 sorpresas, el desbloqueo por fecha y el álbum final.
+- fotos/: las cinco fotografías que aparecen únicamente en el día 31.
+
+CÓMO ABRIRLO
+1. Descomprime Jardin_Magico_Eimy.zip.
+2. Abre Visual Studio Code.
+3. En VS Code selecciona Archivo > Abrir carpeta.
+4. Elige la carpeta "Jardin_Magico_Eimy".
+5. Abre index.html en el navegador (doble clic desde el Explorador de archivos).
+
+FECHAS
+El calendario está configurado para diciembre de 2026. Los días se desbloquean
+automáticamente según la fecha local del dispositivo. Los días anteriores
+también permanecen disponibles.
+
+FOTOS DE USTEDES
+El día 31 incluye un álbum con cinco fotografías. Mantén la carpeta "fotos" junto
+a index.html, estilos.css y sorpresas.js para que las imágenes se vean correctamente.
+
+PERSONALIZACIÓN
+Las 31 sorpresas están en el arreglo "surprises" dentro de sorpresas.js.
+El año se puede cambiar en la constante CALENDAR_YEAR al inicio del archivo.
+
+NOTA
+Las fuentes de Google requieren conexión a internet; si no hay conexión,
+la página usará fuentes de respaldo.
